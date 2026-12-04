@@ -1,18 +1,198 @@
 /* css variable */
-:root{
-
+:root {
+    --black: black;
+    --white: white;
+    --orange: #FF5E01;
+    --background: #101518;
+    --surface: #181D20;
+    --card: #1C2124;
+    --border: #3B4145;
+    --text: #F8F8F8;
+    --muted: #C9CDD0;
+    --gold: #FFC400;
+    --midnight: #222326;
+    --silver: #A9ADB1;
+    --sandstone: #CEB89B;
 }
+}
+
 /* universal style */
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
-html{
+
+html {
     font-size: 62.5%;
 }
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+img {
+    width: 100%;
+}
+
 /* header */
-.main{
+.main {
     display: flex;
     justify-content: space-around;
+
+    margin-top: 2rem;
+}
+
+/* humburge */
+.hum {
+    display: none;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    gap: 1rem;
+
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--white);
+}
+
+#btns {
+    background-color: var(--orange);
+    border: none;
+    cursor: pointer;
+    color: var(--white);
+    border-radius: 5px;
+}
+
+#Home {
+    background-image: url(/Assets/images/hero/hero.png);
+
+    background-repeat: no-repeat;
+    height: 70vh;
+    width: 100%;
+
+    padding: 70px;
+
+    background-size: cover;
+}
+
+.hometext {
+    position: relative;
+    top: 50px;
+
+}
+
+h1 {
+    font-weight: bolder;
+    font-size: 4rem;
+    margin: 20px, 0px;
+}
+
+.home_text p {
+    font-size: 20px;
+    line-height: 20px;
+    margin: 10px 0px;
+}
+
+#buy {
+    background-color: var(--orange);
+    border: none;
+    width: 120px;
+    height: 30px;
+    color: var(--white);
+    border-radius: 5px;
+}
+
+#explore {
+    background-color: transparent;
+    color: var(--white);
+    border-radius: 5px;
+    border: 1px solid var(--white);
+    height: 30px;
+}
+
+.star {
+    width: 10px;
+    display: flex;
+}
+#Headphones{
+    width: 100%;
+}
+
+.explore_content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.explore {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Accessories img {
+    width: 250px;
+}
+
+.Accessories span {
+    position: relative;
+    bottom: 30px;
+}
+
+.Accessories p {
+    position: relative;
+    bottom: 35px;
+    font-size: 20px;
+}
+
+#Headphones {
+    padding: 70px;
+}
+
+.listener_image {
+    width: 400px;
+}
+
+@media screen and (max-width:480px) {
+    .hum {
+        display: block;
+        z-index: 100;
+    }
+
+    .navbar {
+        position: fixed;
+        right: -400px;
+        z-index: 90;
+
+        padding: 30px;
+
+        width: 200px;
+        height: 400px;
+
+        flex-direction: column;
+        background-color: var(--black);
+
+        color: var(--white);
+    }
+
+    .navbar.active {
+        right: 0px;
+    }
+    #Home{
+        background-image: url(/Assets/images/hero/hero.png);
+        background-position:center;
+        background-size: contain;
+        
+    }
+
 }
