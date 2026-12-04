@@ -194,5 +194,22 @@ h1 {
         background-size: contain;
         
     }
+    .home_btns {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    #explore {
+        width: 100%;
+    }
+    #buy {
+        width: 100%;
+    }
+    .explore_content {
+        flex-direction: column;
+    }
+    .Accessories img {
+        width: 400px;
+    }
 
 }
